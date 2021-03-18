@@ -114,3 +114,5 @@ Developed as a standalone PHP utility project for messaging and validation workf
 # Update: Bootstrap UI and dashboard layout
 
 # Update: User authentication and session handling
+
+# Update: Bulk SMS integration using Onbuka API
