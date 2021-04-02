@@ -116,3 +116,5 @@ Developed as a standalone PHP utility project for messaging and validation workf
 # Update: User authentication and session handling
 
 # Update: Bulk SMS integration using Onbuka API
+
+# Update: URL shortener feature using Apilayer API
