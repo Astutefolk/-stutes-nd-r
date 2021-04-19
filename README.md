@@ -118,3 +118,5 @@ Developed as a standalone PHP utility project for messaging and validation workf
 # Update: Bulk SMS integration using Onbuka API
 
 # Update: URL shortener feature using Apilayer API
+
+# Update: USA number extractor and validation using Numverify
