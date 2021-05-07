@@ -120,3 +120,5 @@ Developed as a standalone PHP utility project for messaging and validation workf
 # Update: URL shortener feature using Apilayer API
 
 # Update: USA number extractor and validation using Numverify
+
+# Update: SMTP to SMS gateway implementation
