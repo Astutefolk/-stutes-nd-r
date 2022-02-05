@@ -1,0 +1,46 @@
+# Error logs
+error_log
+*.log
+
+# Generated files
+phone_numbers_*.txt
+rezult.txt
+validated_numbers.txt
+send/val/lib/phone_numbers.txt
+
+# Environment variables
+.env
+.env.local
+config.local.php
+send/server/email_config.php
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
+*.swp
+
+# WordPress specific (for the wp subdirectory)
+send/wp/wp-config.php
+send/wp/wp-content/uploads/
+send/wp/wp-content/cache/
+
+# Dependencies (keep composer.json but ignore vendor if needed)
+# vendor/
+
+# Keep specific files
+!LICENSE.txt
+!readme.txt
+!README.txt
+!composer.json
+!package.json
